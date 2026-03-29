@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: 14dev-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: DB_CONNECT_STRING
+        sync: false
+      - key: JWT_KEY
+        sync: false
+      - key: REDIS_PASS
+        sync: false
+      - key: JUDGE0_KEY
+        sync: false
+      - key: GEMINI_KEY
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
